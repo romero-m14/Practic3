@@ -187,7 +187,6 @@ const Dashboard = () => {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-          {/* Card 1: Billing */}
           <div
             className={`flex items-center gap-4 rounded-xl border p-4 shadow-sm cursor-pointer hover:scale-[1.01] transition-transform ${
               isLight
